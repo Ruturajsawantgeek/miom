@@ -1,0 +1,24 @@
+{
+    "herbie": {
+        "pass": "1234",
+        "pfp": "",
+        "bio": ""
+    },
+    "mudman": {
+        "pass": "mudman",
+        "pfp": "",
+        "bio": ""
+    },
+    "poly": {
+        "pass": "poly123",
+        "pfp": "https:\/\/i.pinimg.com\/736x\/96\/58\/ed\/9658ed49df3dfc15bc49c415bd72a942.jpg",
+        "bio": ""
+    },
+    "vee": {
+        "pass": "415804",
+        "pfp": "https:\/\/i.pinimg.com\/736x\/96\/58\/ed\/9658ed49df3dfc15bc49c415bd72a942.jpg",
+        "bio": "meow",
+        "status": "online",
+        "last_seen": 1768499325
+    }
+}
